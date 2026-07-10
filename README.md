@@ -51,7 +51,7 @@ See [ASSET_CREDITS.md](./ASSET_CREDITS.md). No external models, textures, record
 
 GitHub repository: https://github.com/ponyfizz2/whispering-vale
 
-Playable deployment: pending final Sites publication.
+Playable deployment: https://whispering-vale-2026.ponyfizz.chatgpt.site
 
 ## Possible next steps
 
